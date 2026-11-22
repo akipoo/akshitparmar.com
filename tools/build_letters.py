@@ -137,7 +137,7 @@ def build(today):
         path = f'letters/{l["slug"]}/'
         ld = {"@context": "https://schema.org", "@graph": [
             {"@type": "BlogPosting", "@id": f"{SITE}/{path}#post", "headline": l['title'], "description": l['desc'],
-             "datePublished": l['date'].isoformat(), "dateModified": l['date'].isoformat(), "wordCount": l['words'],
+             "datePublished": l['date'].isoformat()+"T08:00:00+05:30", "dateModified": l['date'].isoformat()+"T08:00:00+05:30", "wordCount": l['words'],
              "url": f"{SITE}/{path}", "mainEntityOfPage": f"{SITE}/{path}", "image": f"{SITE}/img/og.jpg",
              "author": {**person, "@type": "Person", "name": "Akshit Suraj Parmar", "url": f"{SITE}/"},
              "isPartOf": {"@id": f"{SITE}/letters/#blog"}},
