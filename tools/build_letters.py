@@ -86,7 +86,7 @@ def signup(h, p):
     <form class="paper" id="sub" name="letter" method="POST" data-netlify="true" netlify-honeypot="company" novalidate>
       <input type="hidden" name="form-name" value="letter"><input type="hidden" name="page" value="">
       <p hidden><label>Leave this empty <input name="company"></label></p>
-      <p class="q">One email a week. Free.</p>
+      <p class="q">One email a week, from me to you.</p>
       <label for="email">Your email</label>
       <input id="email" name="email" type="email" autocomplete="email" placeholder="you@somewhere.com" required>
       <button class="pill" type="submit" id="subBtn" style="align-self:flex-start">Join the letter</button>
@@ -192,7 +192,7 @@ def build(today):
 {items}    </ol>
   </div>
 </section>
-''' + signup('Get them in your inbox.', 'One email every Monday. Free. You can reply to any of them, and I read every reply.')
+''' + signup('Get them in your inbox.', 'One email every Monday, from me to you. Reply to any of them: I read every reply and write back.')
     (OUT / 'index.html').write_text(page(1, 'Letters · Akshit Suraj Parmar', 'Weekly letters by Akshit Suraj Parmar, architect and developer, about building, business and life.', 'letters/', 'website', ld, header, main, footer, pre, fonts), encoding='utf-8')
 
     # --- RSS
