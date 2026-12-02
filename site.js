@@ -1,3 +1,13 @@
+/* Google Analytics 4: loaded from here so every page, including generated letter pages, is measured */
+var GA_ID='G-Z755QRWD1P';
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+(function(){
+  if(location.hostname!=='akshitparmar.com'&&location.hostname!=='www.akshitparmar.com') return;
+  gtag('js',new Date()); gtag('config',GA_ID);
+  var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(s);
+})();
+
 (function(){
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   function css(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim();}
@@ -180,6 +190,7 @@
     btn.disabled=true; m.textContent='Adding you\u2026';
     fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:data.toString()})
       .then(function(r){ if(!r.ok) throw 0;
+        gtag('event','letter_signup',{page_path:location.pathname});
         m.innerHTML='<b>You\u2019re in.</b> The next letter reaches you on Monday morning.'; m.classList.add('done'); f.querySelector('input[type=email]').value=''; })
       .catch(function(){
         m.innerHTML='That didn\u2019t go through. Write to <a href="mailto:'+ME+'?subject='+encodeURIComponent('Add me to the letter')+'">'+ME+'</a> and I\u2019ll add you.'; })
