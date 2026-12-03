@@ -29,7 +29,7 @@ a{color:inherit;text-decoration-thickness:1.5px;text-underline-offset:4px;text-d
 a:hover{color:var(--green)}
 :focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:4px}
 h1,h2,h3,p{margin:0}
-h2{font-family:var(--f-dot);font-weight:900;font-size:clamp(2.1rem,5.2vw,3.8rem);line-height:.98;letter-spacing:.01em;text-wrap:balance}
+h2{font-family:var(--f-dot);font-weight:900;font-size:clamp(1.8rem,4vw,3rem);line-height:.98;letter-spacing:.01em;text-wrap:balance}
 h3{font-family:var(--f-dot);font-weight:800;font-size:1.3rem;letter-spacing:.02em;line-height:1.15}
 .wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .dot{font-family:var(--f-dot);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
@@ -229,7 +229,7 @@ footer{padding-block:clamp(48px,8vw,88px) 40px}
 .chip.live i{background:var(--signal);animation:cur 1.6s steps(2,start) infinite}
 /* pilot page hero */
 .phero{padding-top:calc(72px + clamp(40px,7vw,88px));padding-bottom:clamp(48px,8vw,96px);border-bottom:1px solid var(--line)}
-.phero h1{font-family:var(--f-dot);font-weight:900;font-size:clamp(2.5rem,6.6vw,5.4rem);line-height:.94;letter-spacing:.01em;max-width:15ch;text-wrap:balance;margin-top:18px}
+.phero h1{font-family:var(--f-dot);font-weight:900;font-size:clamp(2.1rem,4.8vw,3.8rem);line-height:.94;letter-spacing:.01em;max-width:15ch;text-wrap:balance;margin-top:18px}
 .phero .sub{color:var(--dim);max-width:60ch;margin-top:22px;font-size:clamp(1.05rem,1.6vw,1.2rem)}
 .crumb{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);display:flex;gap:8px;flex-wrap:wrap}
 .crumb a{text-decoration:none}
