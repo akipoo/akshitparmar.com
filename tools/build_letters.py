@@ -79,7 +79,6 @@ def signup(h, p):
     return f'''<section class="s" id="letter" aria-labelledby="h-letter">
   <div class="wrap letter">
     <div class="copy">
-      <p class="label">The weekly letter</p>
       <h2 id="h-letter">{h}</h2>
       <p>{p}</p>
     </div>
@@ -154,7 +153,6 @@ def build(today):
   <div class="wrap">
     <p class="crumb"><a href="../../">Home</a><span>/</span><a href="../">Letters</a><span>/</span><span>{fmt(l["date"])}</span></p>
     <header class="lhead">
-      <p class="label">The weekly letter · {fmt(l["date"])}</p>
       <h1 id="h1">{html.escape(l["title"])}</h1>
       <p class="mono lmeta">By Akshit Suraj Parmar · {l["minutes"]} min read</p>
     </header>
@@ -181,7 +179,6 @@ def build(today):
 <section class="phero" aria-labelledby="h1">
   <div class="wrap">
     <p class="crumb"><a href="../">Home</a><span>/</span><span>Letters</span></p>
-    <p class="label" style="margin-top:28px">The weekly letter</p>
     <h1 id="h1">Every Monday, one letter.</h1>
     <p class="sub">I write to my family and close friends about building, business and life. These are all of them, newest first.</p>
   </div>
