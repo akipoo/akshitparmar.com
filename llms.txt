@@ -30,5 +30,6 @@ House of Cosmos is the next chapter of the Cosmos legacy, founded in 2000 by Sur
 
 Weekly letters, newest first. Archive: https://akshitparmar.com/letters/ · RSS: https://akshitparmar.com/letters/feed.xml
 
+- [Later has an expiry date](https://akshitparmar.com/letters/later-has-an-expiry-date/) (2026-12-07): Adapted from an idea in a piece by Sahil Bloom (Chronos and Kairos, one-time and repeatable windows).
 - [The secret to inevitable success, I guess](https://akshitparmar.com/letters/the-secret-to-inevitable-success/) (2026-11-13): Every week, my batch-mates and I share what moved in our businesses. Some of it is small and measured, like a process that finally held for a full month or a number that crept up without anyone…
 <!-- /letters -->
